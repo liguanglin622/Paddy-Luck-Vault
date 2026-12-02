@@ -4,6 +4,7 @@
 
 - GitHub 备份：<https://github.com/liguanglin622/Paddy-Luck-Vault>
 - 谷仓开放平台：已上架 · <https://sdgoods.ai/market.html?id=cmx68tpeo00ohmu01i3emn1dk>
+- GitHub Release：<https://github.com/liguanglin622/Paddy-Luck-Vault/releases/tag/v1.0.0>
 - 固件 ID：`cmx68tpeo00ohmu01i3emn1dk`
 
 ![九屏真机预览](preview/preview-final.png)
