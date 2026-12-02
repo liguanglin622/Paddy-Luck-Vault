@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="140" viewBox="0 0 100 140">
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f4d98c"/><stop offset=".5" stop-color="#d7a84b"/><stop offset="1" stop-color="#9a6b27"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dd7767"/><stop offset="1" stop-color="#b84338"/>
+  </linearGradient>
+  <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b7ddc9"/><stop offset=".48" stop-color="#76b69d"/><stop offset="1" stop-color="#4d8977"/>
+  </linearGradient>
+  <linearGradient id="bamboo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d7bd7a"/><stop offset=".5" stop-color="#a67b3f"/><stop offset="1" stop-color="#78512d"/>
+  </linearGradient>
+  <linearGradient id="peach" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fde0d2"/><stop offset=".55" stop-color="#f4b3aa"/><stop offset="1" stop-color="#e68f86"/>
+  </linearGradient>
+  <linearGradient id="lantern" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f8b37b"/><stop offset=".55" stop-color="#e16648"/><stop offset="1" stop-color="#a73c35"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff8ca" stop-opacity=".9"/><stop offset="1" stop-color="#fff8ca" stop-opacity="0"/></radialGradient>
+  <filter id="softshadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#34544d" flood-opacity=".28"/>
+  </filter>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<g opacity=".95">
+    <path d="M4 113C25 107 37 89 43 64" fill="none" stroke="#5f7e70" stroke-width="3"/>
+    <path d="M28 98c-13 3-21 0-25-8 9-7 19-5 25 8zM40 78c-13 3-21 0-24-9 9-7 19-4 24 9zM48 58c-11 3-18 0-21-8 8-6 17-4 21 8z" fill="#94b6a3" stroke="#58776b" stroke-width="1.5"/>
+    <ellipse cx="31.0" cy="84.2" rx="6.1" ry="8.6" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(0.0 31.0 84.2)"/><ellipse cx="37.5" cy="88.9" rx="6.1" ry="8.6" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(72.0 37.5 88.9)"/><ellipse cx="35.0" cy="96.5" rx="6.1" ry="8.6" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(144.0 35.0 96.5)"/><ellipse cx="27.0" cy="96.5" rx="6.1" ry="8.6" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(216.0 27.0 96.5)"/><ellipse cx="24.5" cy="88.9" rx="6.1" ry="8.6" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(288.0 24.5 88.9)"/><circle cx="31" cy="91" r="3.1" fill="#f4d98c" stroke="#9a6b27" stroke-width="1"/>
+    <ellipse cx="49.0" cy="56.6" rx="6.6" ry="9.4" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(0.0 49.0 56.6)"/><ellipse cx="56.1" cy="61.7" rx="6.6" ry="9.4" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(72.0 56.1 61.7)"/><ellipse cx="53.4" cy="70.0" rx="6.6" ry="9.4" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(144.0 53.4 70.0)"/><ellipse cx="44.6" cy="70.0" rx="6.6" ry="9.4" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(216.0 44.6 70.0)"/><ellipse cx="41.9" cy="61.7" rx="6.6" ry="9.4" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(288.0 41.9 61.7)"/><circle cx="49" cy="64" r="3.4" fill="#f4d98c" stroke="#9a6b27" stroke-width="1"/>
+    <ellipse cx="18.0" cy="67.4" rx="5.0" ry="7.0" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(0.0 18.0 67.4)"/><ellipse cx="23.3" cy="71.3" rx="5.0" ry="7.0" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(72.0 23.3 71.3)"/><ellipse cx="21.3" cy="77.5" rx="5.0" ry="7.0" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(144.0 21.3 77.5)"/><ellipse cx="14.7" cy="77.5" rx="5.0" ry="7.0" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(216.0 14.7 77.5)"/><ellipse cx="12.7" cy="71.3" rx="5.0" ry="7.0" fill="#fff7f0" stroke="#c58a8e" stroke-width="1.4" transform="rotate(288.0 12.7 71.3)"/><circle cx="18" cy="73" r="2.5" fill="#f4d98c" stroke="#9a6b27" stroke-width="1"/>
+    <path d="M27 114c-4 10-11 15-22 17M40 99c-1 9-5 16-12 21" fill="none" stroke="#6a897b" stroke-width="2" opacity=".7"/>
+    </g></svg>

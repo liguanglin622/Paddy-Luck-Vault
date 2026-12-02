@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f4d98c"/><stop offset=".5" stop-color="#d7a84b"/><stop offset="1" stop-color="#9a6b27"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dd7767"/><stop offset="1" stop-color="#b84338"/>
+  </linearGradient>
+  <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b7ddc9"/><stop offset=".48" stop-color="#76b69d"/><stop offset="1" stop-color="#4d8977"/>
+  </linearGradient>
+  <linearGradient id="bamboo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d7bd7a"/><stop offset=".5" stop-color="#a67b3f"/><stop offset="1" stop-color="#78512d"/>
+  </linearGradient>
+  <linearGradient id="peach" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fde0d2"/><stop offset=".55" stop-color="#f4b3aa"/><stop offset="1" stop-color="#e68f86"/>
+  </linearGradient>
+  <linearGradient id="lantern" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f8b37b"/><stop offset=".55" stop-color="#e16648"/><stop offset="1" stop-color="#a73c35"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff8ca" stop-opacity=".9"/><stop offset="1" stop-color="#fff8ca" stop-opacity="0"/></radialGradient>
+  <filter id="softshadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#34544d" flood-opacity=".28"/>
+  </filter>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<path d="M27 31c7 33 16 54 37 54s30-21 37-54" fill="none" stroke="#9a6b27" stroke-width="7" stroke-linecap="round"/>
+    <path d="M27 31c7 33 16 54 37 54s30-21 37-54" fill="none" stroke="#f4d98c" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/>
+    <g>
+      <circle cx="34" cy="48" r="7" fill="url(#jade)" stroke="#315b56" stroke-width="2"/>
+      <circle cx="43" cy="66" r="6" fill="#fff8e8" stroke="#9a6b27" stroke-width="2"/>
+      <circle cx="53" cy="80" r="7" fill="url(#jade)" stroke="#315b56" stroke-width="2"/>
+      <circle cx="64" cy="88" r="9" fill="#fff8e8" stroke="#9a6b27" stroke-width="2"/>
+      <circle cx="76" cy="81" r="7" fill="url(#jade)" stroke="#315b56" stroke-width="2"/>
+      <circle cx="86" cy="66" r="6" fill="#fff8e8" stroke="#9a6b27" stroke-width="2"/>
+      <circle cx="94" cy="48" r="7" fill="url(#jade)" stroke="#315b56" stroke-width="2"/>
+    </g>
+    <ellipse cx="64.0" cy="82.4" rx="5.0" ry="7.0" fill="#fff5e9" stroke="#b8888d" stroke-width="1.4" transform="rotate(0.0 64.0 82.4)"/><ellipse cx="69.3" cy="86.3" rx="5.0" ry="7.0" fill="#fff5e9" stroke="#b8888d" stroke-width="1.4" transform="rotate(72.0 69.3 86.3)"/><ellipse cx="67.3" cy="92.5" rx="5.0" ry="7.0" fill="#fff5e9" stroke="#b8888d" stroke-width="1.4" transform="rotate(144.0 67.3 92.5)"/><ellipse cx="60.7" cy="92.5" rx="5.0" ry="7.0" fill="#fff5e9" stroke="#b8888d" stroke-width="1.4" transform="rotate(216.0 60.7 92.5)"/><ellipse cx="58.7" cy="86.3" rx="5.0" ry="7.0" fill="#fff5e9" stroke="#b8888d" stroke-width="1.4" transform="rotate(288.0 58.7 86.3)"/><circle cx="64" cy="88" r="2.5" fill="#f4d98c" stroke="#9a6b27" stroke-width="1"/>
+    <path d="M64 97v14M55 111l9-7 9 7" fill="none" stroke="#b84338" stroke-width="4" stroke-linecap="round"/></svg>

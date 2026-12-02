@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f4d98c"/><stop offset=".5" stop-color="#d7a84b"/><stop offset="1" stop-color="#9a6b27"/>
+  </linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dd7767"/><stop offset="1" stop-color="#b84338"/>
+  </linearGradient>
+  <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b7ddc9"/><stop offset=".48" stop-color="#76b69d"/><stop offset="1" stop-color="#4d8977"/>
+  </linearGradient>
+  <linearGradient id="bamboo" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#d7bd7a"/><stop offset=".5" stop-color="#a67b3f"/><stop offset="1" stop-color="#78512d"/>
+  </linearGradient>
+  <linearGradient id="peach" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fde0d2"/><stop offset=".55" stop-color="#f4b3aa"/><stop offset="1" stop-color="#e68f86"/>
+  </linearGradient>
+  <linearGradient id="lantern" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f8b37b"/><stop offset=".55" stop-color="#e16648"/><stop offset="1" stop-color="#a73c35"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff8ca" stop-opacity=".9"/><stop offset="1" stop-color="#fff8ca" stop-opacity="0"/></radialGradient>
+  <filter id="softshadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#34544d" flood-opacity=".28"/>
+  </filter>
+  <filter id="blur6"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<ellipse cx="64" cy="110" rx="22" ry="5" fill="#57766e" opacity=".15"/>
+    <path d="M64 18c-5 0-8 5-5 10-2 9-17 10-20 23-3 12 6 19 10 24-4 4-8 10-7 18 2 13 13 21 23 21s22-8 23-21c1-8-3-14-7-18 4-5 13-12 10-24-3-13-18-14-20-23 3-5 0-10-7-10z" fill="url(#gold)" stroke="#3d3a30" stroke-width="4" filter="url(#softshadow)"/>
+    <path d="M64 57c-13 0-18 11-14 20 3 8 9 8 14 13 5-5 11-5 14-13 4-9-1-20-14-20z" fill="none" stroke="#fff1b7" stroke-width="2" opacity=".8"/>
+    <path d="M64 18c1-7 8-11 14-9-1 7-7 11-14 9z" fill="#76b69d" stroke="#315b56" stroke-width="2"/>
+    <path d="M54 26c-10-6-19-1-20 7 8 3 16 1 20-7z" fill="#76b69d" stroke="#315b56" stroke-width="2"/>
+    <path d="M62 74l-9 10 10 10" fill="none" stroke="#b84338" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="49" cy="44" r="5" fill="#fff4bf" opacity=".7"/></svg>
