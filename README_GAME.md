@@ -2,6 +2,9 @@
 
 基于谷仓官方开源 BSP（`SDGOODS/SDGOODS-ESP32S3`）派生的单应用固件。设备为 **360×360 圆屏、CST816 触摸、ESP32-S3-R8 + 8MB PSRAM**。
 
+- GitHub 备份：<https://github.com/liguanglin622/Paddy-Luck-Vault>
+- 谷仓开放平台：已提交审核（Luck Vault · 1.0.0，2026-12-02）
+
 ![九屏真机预览](preview/preview-final.png)
 
 ## 已实现玩法
